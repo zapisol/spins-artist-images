@@ -1,5 +1,5 @@
 {
-  "commit": "b6bcff72f4d0d1ee06b92155bf20b5642614a512",
+  "commit": "514f0821664e58b106c79fdc8816cfdf665c5846",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -606,6 +606,12 @@
         "Tove Styrke"
       ],
       "hash": "9e3228ae10e9"
+    },
+    "6fbefsb4": {
+      "names": [
+        "Tricky"
+      ],
+      "hash": "bbf3b715e8a3"
     },
     "ry4931b5": {
       "names": [
