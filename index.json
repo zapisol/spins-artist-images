@@ -1,5 +1,5 @@
 {
-  "commit": "514f0821664e58b106c79fdc8816cfdf665c5846",
+  "commit": "fa0752e83469d39233f9ac6193eebf50f41f2a08",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -12,6 +12,12 @@
         "Amanda Jenssen"
       ],
       "hash": "b2b84edaba5c"
+    },
+    "803bxwp4": {
+      "names": [
+        "Andrew Bird"
+      ],
+      "hash": "4c41e2f87e37"
     },
     "le8mfc6l": {
       "names": [
