@@ -1,5 +1,5 @@
 {
-  "commit": "e1db10e82a73f37b0817887b3d5313d631883228",
+  "commit": "f52b5c7b742af8d95e048c05a9770ea7e7ff3a1d",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -90,6 +90,12 @@
         "Björn Olsson"
       ],
       "hash": "835abc28d7e8"
+    },
+    "1juvuoki": {
+      "names": [
+        "Blizzak & Deph-O"
+      ],
+      "hash": "ff187ab9f003"
     },
     "51xtiq2l": {
       "names": [
