@@ -1,5 +1,5 @@
 {
-  "commit": "a9cb68847ffc715cff4883bc0ef4ae35ce6d9621",
+  "commit": "fe741efdaf06c1fcc0339200bd0e819bb938e016",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -408,6 +408,12 @@
         "Molly Sandén"
       ],
       "hash": "4a21eaa86cfc"
+    },
+    "rtduzch6": {
+      "names": [
+        "Mos Def"
+      ],
+      "hash": "79e7c30b8afc"
     },
     "sko5guck": {
       "names": [
