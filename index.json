@@ -1,5 +1,5 @@
 {
-  "commit": "fa0752e83469d39233f9ac6193eebf50f41f2a08",
+  "commit": "fc50b19f56f32b4a56d3c459a9a857e2b086a5e4",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -138,6 +138,12 @@
         "Damien Rice"
       ],
       "hash": "13f8b6e691aa"
+    },
+    "vq2wsus4": {
+      "names": [
+        "David Bowie"
+      ],
+      "hash": "b0dac3032ab2"
     },
     "k2dr4tjo": {
       "names": [
