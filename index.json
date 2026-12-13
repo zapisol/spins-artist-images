@@ -1,5 +1,5 @@
 {
-  "commit": "d72825187d603c4ecc4dd98aa609bd1ab95cdf1e",
+  "commit": "b6bcff72f4d0d1ee06b92155bf20b5642614a512",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -144,6 +144,12 @@
         "Deftones"
       ],
       "hash": "02c037573a9c"
+    },
+    "znnav1l6": {
+      "names": [
+        "Devendra Banhart"
+      ],
+      "hash": "d1f18e4225f0"
     },
     "bt41twjc": {
       "names": [
