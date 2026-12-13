@@ -1,5 +1,5 @@
 {
-  "commit": "16e359fef0cab36cfeae2464ee55cb3ef9631fce",
+  "commit": "1648b94e9c466b001b67aa72406ff7f5fbe3fd83",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -528,6 +528,12 @@
         "Seafret"
       ],
       "hash": "b31116e132d8"
+    },
+    "n447yrtl": {
+      "names": [
+        "Sleep Token"
+      ],
+      "hash": "5bd1cff46dbe"
     },
     "yb3jmory": {
       "names": [
