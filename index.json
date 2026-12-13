@@ -1,108 +1,623 @@
 {
-  "commit": "6398d8cb00e56ee4a86697aa922d6166fb716507",
-  "images": {
-    "A Perfect Circle": "970c0fb66818",
-    "Amanda Jenssen": "b2b84edaba5c",
-    "Ane Brun": "bdd182d6322a",
-    "Anna Ternheim": "6ac4a3dfce4e",
-    "Antony & The Johnsons": "8fd44cdc18fc",
-    "Arcade Fire": "a769f0ab06f1",
-    "Architects": "f43931a3cdd6",
-    "Astrid S": "cc0e2d6eb4c6",
-    "Band Of Horses": "6bc486ff1d9e",
-    "Beth Gibbons": "d34a4ab8b6e0",
-    "Big Thief": "1d505522c9cb",
-    "Billie Eilish": "d746f5c04d96",
-    "Björk": "ae0e0fff0032",
-    "Björn Olsson": "835abc28d7e8",
-    "Blur": "e8a095f1a27d",
-    "Bo Hansson": "494902f0333f",
-    "Bo Kaspers Orkester": "d83a267fdf04",
-    "Bob Dylan": "882cee0ded7b",
-    "Bombay Bicycle Club": "5d45ee3947ad",
-    "Bon Iver": "097bf36eea7a",
-    "Cult Of Luna": "73c8f8da1b7f",
-    "DJ Cam": "a446dd940868",
-    "Damien Rice": "13f8b6e691aa",
-    "David Gray": "b59351233ffa",
-    "Deftones": "02c037573a9c",
-    "Eels": "37427d4ee020",
-    "Elton John": "a56f0edca687",
-    "Elvis Presley": "af3cdcf775fd",
-    "Embraced": "a36a58e73e92",
-    "Ennio Morricone": "1688348a4560",
-    "Fleetwood Mac": "650b0d234b2d",
-    "Glen Hansard": "21de35da8de9",
-    "Håkan Hellström": "2392f0af3417",
-    "Ida": "71605c32d397",
-    "Jackson C. Frank": "9835f06fb50c",
-    "Jenny Wilson": "61f1fafb6c99",
-    "Jewel": "2a6df56a4cc2",
-    "John Lennon": "bbdf5c2e7129",
-    "Julia Michaels": "3a5f5b98c7d1",
-    "Julie Christmas": "6a467f295439",
-    "Karnivool": "3df19d842b36",
-    "Kathryn Williams": "e6bbe430af1b",
-    "Kent": "1390cc067ce5",
-    "Kings Of Leon": "e0c57c5bb362",
-    "Kristofer Åström": "da2de3c7945d",
-    "Kullrusk": "2e65e7fca96a",
-    "Lana Del Rey": "7fc90364a833",
-    "Lars Winnerbäck": "7b383c93f847",
-    "Leonard Cohen": "151d0057713b",
-    "Lifehouse": "e2584517ad42",
-    "Lilium": "ec5cdfe15f71",
-    "M83": "5952a41e4152",
-    "Manchester Orchestra": "55ab87011a4c",
-    "Markéta Irglová": "702607171ca9",
-    "Massive Attack": "267936fd1a28",
-    "Michael Kiwanuka": "6907763648da",
-    "Mitski": "99450c52ea86",
-    "Mogwai": "99a68a5c49be",
-    "Molly Sandén": "4a21eaa86cfc",
-    "Muse": "5ef0eab28123",
-    "Møl": "09ac52299447",
-    "Nancy Sinatra": "d89b626ff187",
-    "Neil Young": "f0f536776602",
-    "Niall Horan": "ce0ad2523433",
-    "Nick Drake": "fae72209942c",
-    "Nine": "2a96f0ba2952",
-    "Opeth": "e50fcabce9d1",
-    "Pearl Jam": "80b83e3d1406",
-    "Pink Floyd": "1e81e0bc7c04",
-    "Porcupine Tree": "1f37865343d9",
-    "Portishead": "16c15dee5832",
-    "Prodigy": "5008bcb3f31e",
-    "Radiohead": "754c74365187",
-    "Refused": "4298239c9204",
-    "Roy Harper": "37e66ace7101",
-    "Rustin Man": "b38d69bab6c8",
-    "Ryan Adams": "6233f9f0c45a",
-    "Scott Walker": "3b67e219059b",
-    "Seafret": "b31116e132d8",
-    "Soen": "6a0ba3254d7c",
-    "Sophie Zelmani": "9ec1a0c5f98b",
-    "Steely Dan": "a3746b98eb66",
-    "Stina Nordenstam": "42b3d0570f83",
-    "Tame Impala": "e01f3aae4dc5",
-    "Taylor Swift": "c25e50030240",
-    "The Beatles": "12aeb44809ca",
-    "The Civil Wars": "eba0e9a0e726",
-    "The Cure": "3e25617d965f",
-    "The Last Shadow Puppets": "b6c8cd58c16c",
-    "The National": "01af13f912b5",
-    "The Radio Dept.": "401a6c48e213",
-    "The Smashing Pumpkins": "6f711348c2f0",
-    "The Streets": "87a2e3758c0d",
-    "The Undertones": "86421d1b28fc",
-    "The Who": "d5c91138e8b7",
-    "Tom Waits": "065a7fb23835",
-    "Tomas Andersson Wij": "800986d116d2",
-    "Tool": "3f3de58c3e5f",
-    "Tove Styrke": "9e3228ae10e9",
-    "Twenty One Pilots": "68ce4692f4a5",
-    "Vulkan": "dda72dfea18c",
-    "Weeping Willows": "117e54624ce3",
-    "Yann Tiersen": "5165be8da978"
+  "commit": "bc23a8790629e3992e84021254f967b84b54bd99",
+  "artists": {
+    "zc9bc76v": {
+      "names": [
+        "A Perfect Circle"
+      ],
+      "hash": "970c0fb66818"
+    },
+    "0ygr9ouj": {
+      "names": [
+        "Amanda Jenssen"
+      ],
+      "hash": "b2b84edaba5c"
+    },
+    "le8mfc6l": {
+      "names": [
+        "Ane Brun"
+      ],
+      "hash": "bdd182d6322a"
+    },
+    "wkez8ekx": {
+      "names": [
+        "Anna Ternheim"
+      ],
+      "hash": "6ac4a3dfce4e"
+    },
+    "iuazvdgb": {
+      "names": [
+        "Antony & The Johnsons"
+      ],
+      "hash": "8fd44cdc18fc"
+    },
+    "9n8plvam": {
+      "names": [
+        "Arcade Fire"
+      ],
+      "hash": "a769f0ab06f1"
+    },
+    "l1ap1aot": {
+      "names": [
+        "Architects"
+      ],
+      "hash": "f43931a3cdd6"
+    },
+    "we85lhq3": {
+      "names": [
+        "Astrid S"
+      ],
+      "hash": "cc0e2d6eb4c6"
+    },
+    "6eqbgzgq": {
+      "names": [
+        "Band Of Horses"
+      ],
+      "hash": "6bc486ff1d9e"
+    },
+    "vf6u0u4e": {
+      "names": [
+        "Beth Gibbons"
+      ],
+      "hash": "d34a4ab8b6e0"
+    },
+    "x16y3u06": {
+      "names": [
+        "Big Thief"
+      ],
+      "hash": "1d505522c9cb"
+    },
+    "6vr4wn3w": {
+      "names": [
+        "Billie Eilish"
+      ],
+      "hash": "d746f5c04d96"
+    },
+    "6afhw0ud": {
+      "names": [
+        "Björk"
+      ],
+      "hash": "ae0e0fff0032"
+    },
+    "0oarbox5": {
+      "names": [
+        "Björn Olsson"
+      ],
+      "hash": "835abc28d7e8"
+    },
+    "51xtiq2l": {
+      "names": [
+        "Blur"
+      ],
+      "hash": "e8a095f1a27d"
+    },
+    "0yummkaj": {
+      "names": [
+        "Bo Hansson"
+      ],
+      "hash": "494902f0333f"
+    },
+    "xa0383iv": {
+      "names": [
+        "Bo Kaspers Orkester"
+      ],
+      "hash": "d83a267fdf04"
+    },
+    "ck4imkkd": {
+      "names": [
+        "Bob Dylan"
+      ],
+      "hash": "882cee0ded7b"
+    },
+    "eblbq2bp": {
+      "names": [
+        "Bombay Bicycle Club"
+      ],
+      "hash": "5d45ee3947ad"
+    },
+    "vj719jyt": {
+      "names": [
+        "Bon Iver"
+      ],
+      "hash": "097bf36eea7a"
+    },
+    "kvyw08qf": {
+      "names": [
+        "Cult Of Luna"
+      ],
+      "hash": "73c8f8da1b7f"
+    },
+    "b7b18p11": {
+      "names": [
+        "Damien Rice"
+      ],
+      "hash": "13f8b6e691aa"
+    },
+    "k2dr4tjo": {
+      "names": [
+        "David Gray"
+      ],
+      "hash": "b59351233ffa"
+    },
+    "yq3jtx04": {
+      "names": [
+        "Deftones"
+      ],
+      "hash": "02c037573a9c"
+    },
+    "bt41twjc": {
+      "names": [
+        "DJ Cam"
+      ],
+      "hash": "a446dd940868"
+    },
+    "1m42c8mn": {
+      "names": [
+        "Eels"
+      ],
+      "hash": "37427d4ee020"
+    },
+    "3kpscbxp": {
+      "names": [
+        "Elton John"
+      ],
+      "hash": "a56f0edca687"
+    },
+    "z3cy3w67": {
+      "names": [
+        "Elvis Presley"
+      ],
+      "hash": "af3cdcf775fd"
+    },
+    "a5nhh0g4": {
+      "names": [
+        "Embraced"
+      ],
+      "hash": "a36a58e73e92"
+    },
+    "khdgwlh8": {
+      "names": [
+        "Ennio Morricone"
+      ],
+      "hash": "1688348a4560"
+    },
+    "hveqhjzh": {
+      "names": [
+        "Fleetwood Mac"
+      ],
+      "hash": "650b0d234b2d"
+    },
+    "sb9nmchb": {
+      "names": [
+        "Glen Hansard"
+      ],
+      "hash": "21de35da8de9"
+    },
+    "77iksnbk": {
+      "names": [
+        "Håkan Hellström"
+      ],
+      "hash": "2392f0af3417"
+    },
+    "qg7vqv8b": {
+      "names": [
+        "Ida"
+      ],
+      "hash": "71605c32d397"
+    },
+    "hh0ocywj": {
+      "names": [
+        "Jackson C. Frank"
+      ],
+      "hash": "9835f06fb50c"
+    },
+    "3srqclzt": {
+      "names": [
+        "Jenny Wilson"
+      ],
+      "hash": "61f1fafb6c99"
+    },
+    "9wh3u8d2": {
+      "names": [
+        "Jewel"
+      ],
+      "hash": "2a6df56a4cc2"
+    },
+    "pp5slj3c": {
+      "names": [
+        "John Lennon"
+      ],
+      "hash": "bbdf5c2e7129"
+    },
+    "3bnha8op": {
+      "names": [
+        "Julia Michaels"
+      ],
+      "hash": "3a5f5b98c7d1"
+    },
+    "c9wql2wv": {
+      "names": [
+        "Julie Christmas"
+      ],
+      "hash": "6a467f295439"
+    },
+    "0s8w5jsy": {
+      "names": [
+        "Karnivool"
+      ],
+      "hash": "3df19d842b36"
+    },
+    "00ys7i6k": {
+      "names": [
+        "Kathryn Williams"
+      ],
+      "hash": "e6bbe430af1b"
+    },
+    "uqrg5q1g": {
+      "names": [
+        "Kent"
+      ],
+      "hash": "1390cc067ce5"
+    },
+    "3yq55zqt": {
+      "names": [
+        "Kings Of Leon"
+      ],
+      "hash": "e0c57c5bb362"
+    },
+    "x2k6ekqn": {
+      "names": [
+        "Kristofer Åström"
+      ],
+      "hash": "da2de3c7945d"
+    },
+    "uoyqh8by": {
+      "names": [
+        "Kullrusk"
+      ],
+      "hash": "2e65e7fca96a"
+    },
+    "0w0xkpi0": {
+      "names": [
+        "Lana Del Rey"
+      ],
+      "hash": "7fc90364a833"
+    },
+    "qa1fawia": {
+      "names": [
+        "Lars Winnerbäck"
+      ],
+      "hash": "7b383c93f847"
+    },
+    "zm4dddf2": {
+      "names": [
+        "Leonard Cohen"
+      ],
+      "hash": "151d0057713b"
+    },
+    "o6ufxdfe": {
+      "names": [
+        "Lifehouse"
+      ],
+      "hash": "e2584517ad42"
+    },
+    "kicggy93": {
+      "names": [
+        "Lilium"
+      ],
+      "hash": "ec5cdfe15f71"
+    },
+    "kcni18to": {
+      "names": [
+        "M83"
+      ],
+      "hash": "5952a41e4152"
+    },
+    "5izyduxb": {
+      "names": [
+        "Manchester Orchestra"
+      ],
+      "hash": "55ab87011a4c"
+    },
+    "3i652l3u": {
+      "names": [
+        "Markéta Irglová"
+      ],
+      "hash": "702607171ca9"
+    },
+    "jlrgei28": {
+      "names": [
+        "Massive Attack"
+      ],
+      "hash": "267936fd1a28"
+    },
+    "34xs6nv8": {
+      "names": [
+        "Michael Kiwanuka"
+      ],
+      "hash": "6907763648da"
+    },
+    "t3sgltmc": {
+      "names": [
+        "Mitski"
+      ],
+      "hash": "99450c52ea86"
+    },
+    "nn3e5xxc": {
+      "names": [
+        "Mogwai"
+      ],
+      "hash": "99a68a5c49be"
+    },
+    "e78aikmh": {
+      "names": [
+        "Molly Sandén"
+      ],
+      "hash": "4a21eaa86cfc"
+    },
+    "e16qovzh": {
+      "names": [
+        "Muse"
+      ],
+      "hash": "5ef0eab28123"
+    },
+    "0c0pace0": {
+      "names": [
+        "Møl"
+      ],
+      "hash": "09ac52299447"
+    },
+    "042g5gz7": {
+      "names": [
+        "Nancy Sinatra"
+      ],
+      "hash": "d89b626ff187"
+    },
+    "mmlhtcvh": {
+      "names": [
+        "Neil Young"
+      ],
+      "hash": "f0f536776602"
+    },
+    "okzjfrix": {
+      "names": [
+        "Niall Horan"
+      ],
+      "hash": "ce0ad2523433"
+    },
+    "xa21fyw9": {
+      "names": [
+        "Nick Drake"
+      ],
+      "hash": "fae72209942c"
+    },
+    "yzz8488j": {
+      "names": [
+        "Nine"
+      ],
+      "hash": "2a96f0ba2952"
+    },
+    "ffgayy9p": {
+      "names": [
+        "Opeth"
+      ],
+      "hash": "e50fcabce9d1"
+    },
+    "fwmzd6si": {
+      "names": [
+        "Pearl Jam"
+      ],
+      "hash": "80b83e3d1406"
+    },
+    "8krsdxag": {
+      "names": [
+        "Pink Floyd"
+      ],
+      "hash": "1e81e0bc7c04"
+    },
+    "6zmrfg2j": {
+      "names": [
+        "Porcupine Tree"
+      ],
+      "hash": "1f37865343d9"
+    },
+    "0r95vxf9": {
+      "names": [
+        "Portishead"
+      ],
+      "hash": "16c15dee5832"
+    },
+    "ciyrvtvl": {
+      "names": [
+        "Prodigy"
+      ],
+      "hash": "5008bcb3f31e"
+    },
+    "a8zv96er": {
+      "names": [
+        "Radiohead"
+      ],
+      "hash": "754c74365187"
+    },
+    "rr3jttci": {
+      "names": [
+        "Refused"
+      ],
+      "hash": "4298239c9204"
+    },
+    "r70wll30": {
+      "names": [
+        "Roy Harper"
+      ],
+      "hash": "37e66ace7101"
+    },
+    "a8kphpb9": {
+      "names": [
+        "Rustin Man"
+      ],
+      "hash": "b38d69bab6c8"
+    },
+    "8v4cyx4d": {
+      "names": [
+        "Ryan Adams"
+      ],
+      "hash": "6233f9f0c45a"
+    },
+    "prwmozen": {
+      "names": [
+        "Scott Walker"
+      ],
+      "hash": "3b67e219059b"
+    },
+    "mvsv0l3p": {
+      "names": [
+        "Seafret"
+      ],
+      "hash": "b31116e132d8"
+    },
+    "ejdwa6u3": {
+      "names": [
+        "Soen"
+      ],
+      "hash": "6a0ba3254d7c"
+    },
+    "tniombqs": {
+      "names": [
+        "Sophie Zelmani"
+      ],
+      "hash": "9ec1a0c5f98b"
+    },
+    "7ahhdonp": {
+      "names": [
+        "Steely Dan"
+      ],
+      "hash": "a3746b98eb66"
+    },
+    "blmskq1o": {
+      "names": [
+        "Stina Nordenstam"
+      ],
+      "hash": "42b3d0570f83"
+    },
+    "dycfskey": {
+      "names": [
+        "Tame Impala"
+      ],
+      "hash": "e01f3aae4dc5"
+    },
+    "iu0s9law": {
+      "names": [
+        "Taylor Swift"
+      ],
+      "hash": "c25e50030240"
+    },
+    "twtnw535": {
+      "names": [
+        "The Beatles"
+      ],
+      "hash": "12aeb44809ca"
+    },
+    "m2x53y9h": {
+      "names": [
+        "The Civil Wars"
+      ],
+      "hash": "eba0e9a0e726"
+    },
+    "zs8w7eat": {
+      "names": [
+        "The Cure"
+      ],
+      "hash": "3e25617d965f"
+    },
+    "80ldgxxc": {
+      "names": [
+        "The Last Shadow Puppets"
+      ],
+      "hash": "b6c8cd58c16c"
+    },
+    "stt0418h": {
+      "names": [
+        "The National"
+      ],
+      "hash": "01af13f912b5"
+    },
+    "yimqpq40": {
+      "names": [
+        "The Radio Dept."
+      ],
+      "hash": "401a6c48e213"
+    },
+    "1s9dge52": {
+      "names": [
+        "The Smashing Pumpkins"
+      ],
+      "hash": "6f711348c2f0"
+    },
+    "z1kol4cq": {
+      "names": [
+        "The Streets"
+      ],
+      "hash": "87a2e3758c0d"
+    },
+    "lahdppgn": {
+      "names": [
+        "The Undertones"
+      ],
+      "hash": "86421d1b28fc"
+    },
+    "bm6ta2ds": {
+      "names": [
+        "The Who"
+      ],
+      "hash": "d5c91138e8b7"
+    },
+    "gbqi24xj": {
+      "names": [
+        "Tom Waits"
+      ],
+      "hash": "065a7fb23835"
+    },
+    "a7j17bcz": {
+      "names": [
+        "Tomas Andersson Wij"
+      ],
+      "hash": "800986d116d2"
+    },
+    "uxpf0ged": {
+      "names": [
+        "Tool"
+      ],
+      "hash": "3f3de58c3e5f"
+    },
+    "bujkau65": {
+      "names": [
+        "Tove Styrke"
+      ],
+      "hash": "9e3228ae10e9"
+    },
+    "ry4931b5": {
+      "names": [
+        "Twenty One Pilots"
+      ],
+      "hash": "68ce4692f4a5"
+    },
+    "af2akpn0": {
+      "names": [
+        "Vulkan"
+      ],
+      "hash": "dda72dfea18c"
+    },
+    "f8bmq97k": {
+      "names": [
+        "Weeping Willows"
+      ],
+      "hash": "117e54624ce3"
+    },
+    "anvaa8eh": {
+      "names": [
+        "Yann Tiersen"
+      ],
+      "hash": "5165be8da978"
+    }
   }
 }
