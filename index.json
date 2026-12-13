@@ -1,5 +1,5 @@
 {
-  "commit": "f7effc9b968d7f7b896019d7cf104bb89e0f1a36",
+  "commit": "16e359fef0cab36cfeae2464ee55cb3ef9631fce",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -300,6 +300,12 @@
         "Kent"
       ],
       "hash": "1390cc067ce5"
+    },
+    "60py51o0": {
+      "names": [
+        "Kings Of Convenience"
+      ],
+      "hash": "1707cdc61b1e"
     },
     "3yq55zqt": {
       "names": [
