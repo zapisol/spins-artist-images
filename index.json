@@ -1,5 +1,5 @@
 {
-  "commit": "5a292fdbfac066f5f2bff10a3dd2a6a8f071c2c5",
+  "commit": "ab233482c171f1545c4fed5bebf5829e3793f3da",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -60,6 +60,12 @@
         "Band Of Horses"
       ],
       "hash": "6bc486ff1d9e"
+    },
+    "qojv1kt4": {
+      "names": [
+        "Beastie Boys"
+      ],
+      "hash": "daeb8f01eae4"
     },
     "vf6u0u4e": {
       "names": [
