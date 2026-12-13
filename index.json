@@ -1,5 +1,5 @@
 {
-  "commit": "fc50b19f56f32b4a56d3c459a9a857e2b086a5e4",
+  "commit": "e1db10e82a73f37b0817887b3d5313d631883228",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -210,6 +210,12 @@
         "Glen Hansard"
       ],
       "hash": "21de35da8de9"
+    },
+    "u6h8032c": {
+      "names": [
+        "Gorillaz"
+      ],
+      "hash": "9b54d81f9772"
     },
     "77iksnbk": {
       "names": [
