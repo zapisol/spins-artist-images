@@ -1,5 +1,5 @@
 {
-  "commit": "ab233482c171f1545c4fed5bebf5829e3793f3da",
+  "commit": "f7effc9b968d7f7b896019d7cf104bb89e0f1a36",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -144,6 +144,12 @@
         "Cult Of Luna"
       ],
       "hash": "73c8f8da1b7f"
+    },
+    "6rlcybrm": {
+      "names": [
+        "Cypress Hill"
+      ],
+      "hash": "0f37bc3d91e1"
     },
     "b7b18p11": {
       "names": [
