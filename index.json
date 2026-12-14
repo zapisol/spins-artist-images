@@ -1,5 +1,5 @@
 {
-  "commit": "320aadffb555383ecf916aad478ec26e489a6039",
+  "commit": "d548eeea991a08f49efdfd13d3be67178533ab44",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -834,6 +834,12 @@
         "The Undertones"
       ],
       "hash": "86421d1b28fc"
+    },
+    "heycdrjx": {
+      "names": [
+        "The Velvet Underground"
+      ],
+      "hash": "7a8f7be0ca0f"
     },
     "u5gjcfy3": {
       "names": [
