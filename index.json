@@ -1,5 +1,5 @@
 {
-  "commit": "e09bbed88cd95978bcaddd68cd86e1dfb55bec51",
+  "commit": "090e342d986b15e533f3462052390827bb7d04da",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -792,6 +792,12 @@
         "The Radio Dept."
       ],
       "hash": "401a6c48e213"
+    },
+    "cca5gfon": {
+      "names": [
+        "The Rolling Stones"
+      ],
+      "hash": "43604181634e"
     },
     "vewtpugm": {
       "names": [
