@@ -1,5 +1,5 @@
 {
-  "commit": "725328cda0c9e053c734552c226b47563803ea62",
+  "commit": "7947f7c12c44f4a77d44e354eb86d561530970ca",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -132,6 +132,12 @@
         "Bob Dylan"
       ],
       "hash": "882cee0ded7b"
+    },
+    "xsyzmb30": {
+      "names": [
+        "Bob Marley"
+      ],
+      "hash": "35776453934b"
     },
     "eblbq2bp": {
       "names": [
