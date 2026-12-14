@@ -1,5 +1,5 @@
 {
-  "commit": "6ee52579d3e185edd666f973f49c5dac3051960b",
+  "commit": "3dc463b83a0c82256b89a0658bd1a83bd1ccde08",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -216,6 +216,12 @@
         "DJ Cam"
       ],
       "hash": "a446dd940868"
+    },
+    "60e93f3y": {
+      "names": [
+        "DJ Krush"
+      ],
+      "hash": "0ef06c50e038"
     },
     "1m42c8mn": {
       "names": [
