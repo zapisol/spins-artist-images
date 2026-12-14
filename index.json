@@ -1,5 +1,5 @@
 {
-  "commit": "d548eeea991a08f49efdfd13d3be67178533ab44",
+  "commit": "48d0f5d53d0414735b52818829238338d29889ea",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -852,6 +852,12 @@
         "The Who"
       ],
       "hash": "d5c91138e8b7"
+    },
+    "d6a0qgva": {
+      "names": [
+        "Tim Hardin"
+      ],
+      "hash": "fac78fdf617c"
     },
     "gbqi24xj": {
       "names": [
