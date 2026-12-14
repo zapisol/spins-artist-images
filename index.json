@@ -1,5 +1,5 @@
 {
-  "commit": "cd12129a9d43e976237796ddc2cd7f525a9a13c4",
+  "commit": "d25146421905d247efd9058a92eed0d30be11591",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -186,6 +186,12 @@
         "Deftones"
       ],
       "hash": "02c037573a9c"
+    },
+    "gvz1p8sc": {
+      "names": [
+        "Depeche Mode"
+      ],
+      "hash": "095fc5d7a4ae"
     },
     "znnav1l6": {
       "names": [
