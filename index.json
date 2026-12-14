@@ -1,5 +1,5 @@
 {
-  "commit": "248db57851d138fd1cbde1b97e74daf6c8d9b2cb",
+  "commit": "e09bbed88cd95978bcaddd68cd86e1dfb55bec51",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -150,6 +150,12 @@
         "Bon Iver"
       ],
       "hash": "097bf36eea7a"
+    },
+    "9ddmvqvu": {
+      "names": [
+        "Cass Elliot"
+      ],
+      "hash": "6378f7bee3aa"
     },
     "ycmjr53g": {
       "names": [
