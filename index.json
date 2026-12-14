@@ -1,5 +1,5 @@
 {
-  "commit": "7e3ba2ce8910db5f2eca5f52300d0bf38b724762",
+  "commit": "aded920b0abbee93919f425a795dbbe36023914a",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -750,6 +750,12 @@
         "Weeping Willows"
       ],
       "hash": "117e54624ce3"
+    },
+    "t2ghgm6k": {
+      "names": [
+        "Weezer"
+      ],
+      "hash": "2031e3d718ec"
     },
     "anvaa8eh": {
       "names": [
