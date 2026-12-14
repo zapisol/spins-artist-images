@@ -1,5 +1,5 @@
 {
-  "commit": "021e63f295abe4e0c91b3e7836d7e5d14f1ed35e",
+  "commit": "c3809b59c518d6d60c037afd2831eb5847788f73",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -270,6 +270,12 @@
         "John Lennon"
       ],
       "hash": "bbdf5c2e7129"
+    },
+    "cxi9ydar": {
+      "names": [
+        "Jon Brion"
+      ],
+      "hash": "b98be7a011cf"
     },
     "3bnha8op": {
       "names": [
