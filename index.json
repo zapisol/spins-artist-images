@@ -1,5 +1,5 @@
 {
-  "commit": "47d91403850f65af40b926d090beeea2b45713e9",
+  "commit": "ee41c3b2e42dcb957b3661f88e5089c76d342fe0",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -36,6 +36,12 @@
         "Antony & The Johnsons"
       ],
       "hash": "8fd44cdc18fc"
+    },
+    "7i5drhof": {
+      "names": [
+        "Aphex Twin"
+      ],
+      "hash": "198e876bb792"
     },
     "9n8plvam": {
       "names": [
