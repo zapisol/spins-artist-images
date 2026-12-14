@@ -1,5 +1,5 @@
 {
-  "commit": "b8be253a5e0b214de24e0ea67bf695c911f98c32",
+  "commit": "01f6c287802660552bf4b4ff3a973097b5678824",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -138,6 +138,12 @@
         "Bon Iver"
       ],
       "hash": "097bf36eea7a"
+    },
+    "ycmjr53g": {
+      "names": [
+        "CocoRosie"
+      ],
+      "hash": "bdb3288170bc"
     },
     "kvyw08qf": {
       "names": [
