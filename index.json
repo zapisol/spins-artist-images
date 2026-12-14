@@ -1,5 +1,5 @@
 {
-  "commit": "600a3203c83e5eae397525657a03f3c780498c64",
+  "commit": "7e3ba2ce8910db5f2eca5f52300d0bf38b724762",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -486,6 +486,12 @@
         "Pearl Jam"
       ],
       "hash": "80b83e3d1406"
+    },
+    "zbo8ywpu": {
+      "names": [
+        "Phoebe Bridgers"
+      ],
+      "hash": "aefdcb25ba10"
     },
     "8krsdxag": {
       "names": [
