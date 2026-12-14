@@ -1,5 +1,5 @@
 {
-  "commit": "3dc463b83a0c82256b89a0658bd1a83bd1ccde08",
+  "commit": "056070c35e46202d800af9dc9ed5abc34e43bc25",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -414,6 +414,12 @@
         "Lars Winnerbäck"
       ],
       "hash": "7b383c93f847"
+    },
+    "eq9y1cvk": {
+      "names": [
+        "Led Zeppelin"
+      ],
+      "hash": "7c15f9865042"
     },
     "zm4dddf2": {
       "names": [
