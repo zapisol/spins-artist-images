@@ -1,5 +1,5 @@
 {
-  "commit": "090e342d986b15e533f3462052390827bb7d04da",
+  "commit": "320aadffb555383ecf916aad478ec26e489a6039",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -774,6 +774,12 @@
         "The Jesus And Mary Chain"
       ],
       "hash": "684766b37dc6"
+    },
+    "03hv6559": {
+      "names": [
+        "The Jimi Hendrix Experience"
+      ],
+      "hash": "07430e2d97c7"
     },
     "80ldgxxc": {
       "names": [
