@@ -1,5 +1,5 @@
 {
-  "commit": "2b76690aa45b9cf9d29850de045a5d639a0b97a5",
+  "commit": "b8be253a5e0b214de24e0ea67bf695c911f98c32",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -600,6 +600,12 @@
         "Steely Dan"
       ],
       "hash": "a3746b98eb66"
+    },
+    "fj830nxy": {
+      "names": [
+        "Steven Wilson"
+      ],
+      "hash": "9f69b1c20f03"
     },
     "blmskq1o": {
       "names": [
