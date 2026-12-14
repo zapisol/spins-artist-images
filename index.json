@@ -1,5 +1,5 @@
 {
-  "commit": "52cb9445060011abc479eb79f103af6f07d6ff7b",
+  "commit": "f0aee327b9dc759f435336ced0c1914d9d333d18",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -624,6 +624,12 @@
         "Steely Dan"
       ],
       "hash": "a3746b98eb66"
+    },
+    "8c33qivj": {
+      "names": [
+        "Stein Torleif Bjella"
+      ],
+      "hash": "2ee9339ca4f8"
     },
     "fj830nxy": {
       "names": [
