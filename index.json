@@ -1,5 +1,5 @@
 {
-  "commit": "39d208c719e3863893c84064742e40669243233d",
+  "commit": "09bd5c2ab8c698f754868697d6301a33bdaeb603",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -606,6 +606,12 @@
         "The Cure"
       ],
       "hash": "3e25617d965f"
+    },
+    "gpl5u6xs": {
+      "names": [
+        "The Drums"
+      ],
+      "hash": "8078b70e916f"
     },
     "80ldgxxc": {
       "names": [
