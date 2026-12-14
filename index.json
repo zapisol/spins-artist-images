@@ -1,5 +1,5 @@
 {
-  "commit": "02b0721db4d7b94b09fee0a113e29b5bc0b0a071",
+  "commit": "671e555181bf89de4567f742fb864e642f76e025",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -360,6 +360,12 @@
         "Lilium"
       ],
       "hash": "ec5cdfe15f71"
+    },
+    "8ugik7tp": {
+      "names": [
+        "Loos Foos & The Fiberglass Cornflake"
+      ],
+      "hash": "cb1080febdb1"
     },
     "kcni18to": {
       "names": [
