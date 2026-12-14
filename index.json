@@ -1,5 +1,5 @@
 {
-  "commit": "09bd5c2ab8c698f754868697d6301a33bdaeb603",
+  "commit": "02b0721db4d7b94b09fee0a113e29b5bc0b0a071",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -612,6 +612,12 @@
         "The Drums"
       ],
       "hash": "8078b70e916f"
+    },
+    "4c39ndqt": {
+      "names": [
+        "The Jesus And Mary Chain"
+      ],
+      "hash": "684766b37dc6"
     },
     "80ldgxxc": {
       "names": [
