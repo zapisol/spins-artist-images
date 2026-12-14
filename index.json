@@ -1,5 +1,5 @@
 {
-  "commit": "8b1d6bae225198a9c1231a1880f05dc26ad91232",
+  "commit": "52cb9445060011abc479eb79f103af6f07d6ff7b",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -630,6 +630,12 @@
         "Steven Wilson"
       ],
       "hash": "9f69b1c20f03"
+    },
+    "brj6tw0r": {
+      "names": [
+        "Stig Brenner"
+      ],
+      "hash": "293546f96fc9"
     },
     "blmskq1o": {
       "names": [
