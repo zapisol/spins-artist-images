@@ -1,5 +1,5 @@
 {
-  "commit": "aded920b0abbee93919f425a795dbbe36023914a",
+  "commit": "269fd8fa5e9dda8d3b5793069140aed54fc274ab",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -234,6 +234,12 @@
         "Gorillaz"
       ],
       "hash": "9b54d81f9772"
+    },
+    "mxx9obg3": {
+      "names": [
+        "Hederos & Hellberg"
+      ],
+      "hash": "4fa619a508c6"
     },
     "77iksnbk": {
       "names": [
