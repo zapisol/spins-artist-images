@@ -1,5 +1,5 @@
 {
-  "commit": "db246718ca7c3730ce463855ae8e7d758bff13e7",
+  "commit": "ab6bbe6743f6858545791c754e25ec8fbf587605",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -282,6 +282,12 @@
         "Fleetwood Mac"
       ],
       "hash": "650b0d234b2d"
+    },
+    "290zwjpc": {
+      "names": [
+        "Glasvegas"
+      ],
+      "hash": "5ed491642ade"
     },
     "sb9nmchb": {
       "names": [
