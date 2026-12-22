@@ -1,5 +1,5 @@
 {
-  "commit": "5e0b0fd3158e90dd8676a7afdc053f5a7257ee55",
+  "commit": "2bafff2aa8f84e59bec10c2cedf1379344396061",
   "artists": {
     "zc9bc76v": {
       "names": [
@@ -66,6 +66,12 @@
         "Band Of Horses"
       ],
       "hash": "6bc486ff1d9e"
+    },
+    "o7diujj5": {
+      "names": [
+        "Bat For Lashes"
+      ],
+      "hash": "f3ac6cd8ab13"
     },
     "qojv1kt4": {
       "names": [
