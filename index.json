@@ -1,5 +1,5 @@
 {
-  "commit": "3401696f95d8aa4fd3327e3681d1e34c21f0cd99",
+  "commit": "fd9704c5d8865ad3b89cf4b681d14fb0cf5dfc55",
   "artists": {
     "aghx3x4w": {
       "names": [
@@ -384,6 +384,12 @@
         "Jon Brion"
       ],
       "hash": "b98be7a011cf"
+    },
+    "arh93ocn": {
+      "names": [
+        "Jon Spencer Blues Explosion"
+      ],
+      "hash": "beaacb57de54"
     },
     "3bnha8op": {
       "names": [
