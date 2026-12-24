@@ -1,5 +1,5 @@
 {
-  "commit": "3506036b7047c36a5bbccf0898a84d95d6edbb55",
+  "commit": "50ad0b46c5ab89f81af2c9f6deccfdc6b9ac95e3",
   "artists": {
     "aghx3x4w": {
       "names": [
@@ -324,6 +324,12 @@
         "Gorillaz"
       ],
       "hash": "9b54d81f9772"
+    },
+    "ie4mcbw2": {
+      "names": [
+        "Griff"
+      ],
+      "hash": "c1e18f6ee657"
     },
     "mxx9obg3": {
       "names": [
