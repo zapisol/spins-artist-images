@@ -1,5 +1,5 @@
 {
-  "commit": "f419d960d68989d6844a59d85bdfcbc95bef3a25",
+  "commit": "c9c950f00daf8a43a8f63fd5f634d03668f36c41",
   "artists": {
     "aghx3x4w": {
       "names": [
@@ -594,6 +594,12 @@
         "Nancy Sinatra"
       ],
       "hash": "d89b626ff187"
+    },
+    "bhjoim1k": {
+      "names": [
+        "Neil Halstead"
+      ],
+      "hash": "550fee8aa57a"
     },
     "mmlhtcvh": {
       "names": [
