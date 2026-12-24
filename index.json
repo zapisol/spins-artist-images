@@ -1,5 +1,5 @@
 {
-  "commit": "cba89d7df096ec626945aa2bc0ec7febfe848947",
+  "commit": "52dc147b35504d89e7ed22813a22b088710cbe48",
   "artists": {
     "aghx3x4w": {
       "names": [
@@ -636,6 +636,12 @@
         "Pearl Jam"
       ],
       "hash": "80b83e3d1406"
+    },
+    "mp2al9rp": {
+      "names": [
+        "Pete Yorn"
+      ],
+      "hash": "3f1a764e85ba"
     },
     "zbo8ywpu": {
       "names": [
