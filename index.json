@@ -1,5 +1,5 @@
 {
-  "commit": "49f375d011a503e8c8b881c4d6ea5ecc21c0159d",
+  "commit": "eaad5671eaa0db2462ecb7d8e9e32b7a8a8913d7",
   "artists": {
     "aghx3x4w": {
       "names": [
@@ -366,6 +366,12 @@
         "Iron & Wine"
       ],
       "hash": "a5008b1a0109"
+    },
+    "f1r5qdov": {
+      "names": [
+        "J. Tillman"
+      ],
+      "hash": "909aa2c641f1"
     },
     "hh0ocywj": {
       "names": [
