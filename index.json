@@ -1,5 +1,5 @@
 {
-  "commit": "50ad0b46c5ab89f81af2c9f6deccfdc6b9ac95e3",
+  "commit": "49f375d011a503e8c8b881c4d6ea5ecc21c0159d",
   "artists": {
     "aghx3x4w": {
       "names": [
@@ -402,6 +402,12 @@
         "Jon Spencer Blues Explosion"
       ],
       "hash": "beaacb57de54"
+    },
+    "vecf6ybw": {
+      "names": [
+        "José González"
+      ],
+      "hash": "cd6b9e020cb8"
     },
     "3bnha8op": {
       "names": [
