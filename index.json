@@ -1,5 +1,5 @@
 {
-  "commit": "400e622a4f2965552cdab62a73baf355b3844a31",
+  "commit": "6124dece09a0df6d383e96e35257b7fe2658db9c",
   "artists": {
     "aghx3x4w": {
       "names": [
@@ -1074,6 +1074,12 @@
         "Yann Tiersen"
       ],
       "hash": "5165be8da978"
+    },
+    "w164qscn": {
+      "names": [
+        "ZZ Top"
+      ],
+      "hash": "f277c9bc2629"
     }
   }
 }
