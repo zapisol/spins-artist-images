@@ -1,5 +1,5 @@
 {
-  "commit": "afc2c522eb1ff6839c57d46abc01d5328fc453e5",
+  "commit": "cd535c81c52615eda8ed5a177a33909cea260547",
   "artists": {
     "aghx3x4w": {
       "names": [
@@ -1002,6 +1002,12 @@
         "The Who"
       ],
       "hash": "d5c91138e8b7"
+    },
+    "n8k7vvum": {
+      "names": [
+        "Thomas Dybdahl"
+      ],
+      "hash": "d5644c65e8fc"
     },
     "d6a0qgva": {
       "names": [
