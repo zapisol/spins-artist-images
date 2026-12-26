@@ -1,5 +1,5 @@
 {
-  "commit": "d509e8ba8a5f431763cfcea7060577c366d7f061",
+  "commit": "e3302c2adac6d5a773bc5cb44ea9f3b82b095ff1",
   "artists": {
     "aghx3x4w": {
       "names": [
@@ -870,6 +870,12 @@
         "Sophie Zelmani"
       ],
       "hash": "9ec1a0c5f98b"
+    },
+    "069i1ip7": {
+      "names": [
+        "Spiritbox"
+      ],
+      "hash": "8d65149627d0"
     },
     "7ahhdonp": {
       "names": [
