@@ -1,5 +1,5 @@
 {
-  "commit": "aa39dfc68db5d0dcf3f110c810cdf4d390cd2fed",
+  "commit": "ba00793c6be2199efe064bdd018470757e65fb7a",
   "artists": {
     "aghx3x4w": {
       "names": [
@@ -1110,6 +1110,12 @@
         "Timbuktu"
       ],
       "hash": "c94ae5c0fbcf"
+    },
+    "scbrc0m8": {
+      "names": [
+        "Tom Petty"
+      ],
+      "hash": "c07efdf73c81"
     },
     "gbqi24xj": {
       "names": [
