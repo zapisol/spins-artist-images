@@ -1,5 +1,5 @@
 {
-  "commit": "c6522d9e2d88a81c89153eccf8ae9e7cfad21853",
+  "commit": "aa39dfc68db5d0dcf3f110c810cdf4d390cd2fed",
   "artists": {
     "aghx3x4w": {
       "names": [
@@ -450,6 +450,12 @@
         "Jon Spencer Blues Explosion"
       ],
       "hash": "beaacb57de54"
+    },
+    "fjh2mqix": {
+      "names": [
+        "Joni Mitchell"
+      ],
+      "hash": "a75e2d8af89f"
     },
     "vecf6ybw": {
       "names": [
