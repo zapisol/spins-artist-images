@@ -1,5 +1,5 @@
 {
-  "commit": "5d49c2e604e5ad2bd20993c5f960c6d4e6a5e444",
+  "commit": "20d51f82b33c8cabf579521106def2c790e29faa",
   "artists": {
     "aghx3x4w": {
       "names": [
@@ -858,6 +858,12 @@
         "Refused"
       ],
       "hash": "4298239c9204"
+    },
+    "sstyqpka": {
+      "names": [
+        "REM"
+      ],
+      "hash": "48d7c86c5c5c"
     },
     "49porf7l": {
       "names": [
