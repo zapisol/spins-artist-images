@@ -1,5 +1,5 @@
 {
-  "commit": "295eee6e014031dd58503482644ed618887fb30e",
+  "commit": "ee00baa127e5ac2369561cd9288c56f553f50164",
   "artists": {
     "aghx3x4w": {
       "names": [
@@ -180,6 +180,12 @@
         "Bon Iver"
       ],
       "hash": "097bf36eea7a"
+    },
+    "lmbw3kdk": {
+      "names": [
+        "Broder Daniel"
+      ],
+      "hash": "adde13e8b70a"
     },
     "9ddmvqvu": {
       "names": [
