@@ -1,5 +1,5 @@
 {
-  "commit": "28fb2507f45c91e262843223c93fb6b704acd09f",
+  "commit": "8c7707a2172a27ad6abe160d04e13fd63204ea66",
   "artists": {
     "aghx3x4w": {
       "names": [
@@ -852,6 +852,12 @@
         "Radiohead"
       ],
       "hash": "754c74365187"
+    },
+    "wc3st30p": {
+      "names": [
+        "Rammstein"
+      ],
+      "hash": "1976ede636bf"
     },
     "rr3jttci": {
       "names": [
