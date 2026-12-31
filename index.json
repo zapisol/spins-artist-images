@@ -1,5 +1,5 @@
 {
-  "commit": "8c7707a2172a27ad6abe160d04e13fd63204ea66",
+  "commit": "6fb78b14d3772b668a017dae590a2d3f2d9b94fe",
   "artists": {
     "aghx3x4w": {
       "names": [
@@ -1015,6 +1015,12 @@
         "Taylor Swift"
       ],
       "hash": "c25e50030240"
+    },
+    "6ew7bmr0": {
+      "names": [
+        "Tears For Fears"
+      ],
+      "hash": "797c619e1531"
     },
     "vxb4rstt": {
       "names": [
