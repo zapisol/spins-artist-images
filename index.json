@@ -1,5 +1,5 @@
 {
-  "commit": "595920bd11a266f93218a431b18e4cfc281711da",
+  "commit": "a8be8ac4eeee4380f23a9795a3816c89255c9c1d",
   "artists": {
     "aghx3x4w": {
       "names": [
@@ -660,6 +660,12 @@
         "Massive Attack"
       ],
       "hash": "267936fd1a28"
+    },
+    "vlsj3ibe": {
+      "names": [
+        "Metallica"
+      ],
+      "hash": "19cb44ffed10"
     },
     "z7ix2ir1": {
       "names": [
