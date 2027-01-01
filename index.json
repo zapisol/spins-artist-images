@@ -1,5 +1,5 @@
 {
-  "commit": "4b957fe989fae19a1eb8cf84519e56c8ad0e3fdf",
+  "commit": "bb817aadd2578cee43e5f0416632af0a0fd5d4ee",
   "artists": {
     "aghx3x4w": {
       "names": [
@@ -822,6 +822,12 @@
         "Opeth"
       ],
       "hash": "e50fcabce9d1"
+    },
+    "7dhrpm6b": {
+      "names": [
+        "Owen Pallett"
+      ],
+      "hash": "d521714645a9"
     },
     "fwmzd6si": {
       "names": [
